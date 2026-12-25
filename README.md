@@ -40,8 +40,8 @@
 
 ```bash
 # 1. Клонувати репозиторій та перейти в папку проєкту
-git clone <URL-репозиторію>
-cd <папка-проєкту>
+git clone https://github.com/mayhemGG1/job-tracker
+cd job-tracker
 
 # 2. Створити віртуальне середовище
 python -m venv .venv
